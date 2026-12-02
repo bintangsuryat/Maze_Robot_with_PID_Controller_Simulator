@@ -3,7 +3,8 @@
 Simulasi robotika berbasis web untuk mempelajari, menyetel, dan memvisualisasikan algoritma kendali **PID (Proportional–Integral–Derivative)** pada robot *differential-drive* bertipe *wall-following* di dalam arena labirin 2D menggunakan pemindai **LiDAR 180°**.
 
 ---
-<img width="400" height="225" alt="2026-12-02 16-04-18" src="https://github.com/user-attachments/assets/7f744188-9dd0-4b60-b2ac-114bc5985a71" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 160029" src="https://github.com/user-attachments/assets/b6aa6aeb-5c52-4fb5-8a6c-b72aea4d394a" />
+
 
 ## Fitur Utama
 
