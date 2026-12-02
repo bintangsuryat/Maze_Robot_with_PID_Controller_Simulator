@@ -47,34 +47,92 @@ Simulasi robotika berbasis web untuk mempelajari, menyetel, dan memvisualisasika
 ## Prasyarat
 
 Pastikan perangkat Anda sudah terpasang:
-- **Node.js** versi **20 LTS** atau **22 LTS** (sudah termasuk `npm`) — dapat diunduh di [nodejs.org](https://nodejs.org/).
-- Browser modern (Chrome, Edge, Firefox, atau Safari).
+- **Node.js** versi **20 LTS** atau **22 LTS** (sudah termasuk `npm`).
+- **Browser modern** (Google Chrome, Microsoft Edge, Mozilla Firefox, atau Brave).
 
 > **Catatan:** Aplikasi simulasi ini berjalan 100% di sisi browser (*client-side*), sehingga tidak memerlukan API key atau konfigurasi database untuk dijalankan secara lokal.
 
 ---
 
-## Langkah Menjalankan Secara Lokal
+## Tutorial Menjalankan di Ubuntu (Linux)
 
-1. **Masuk ke direktori proyek** melalui Terminal (Mac/Linux) atau Command Prompt / PowerShell (Windows):
-   ```bash
-   cd path/ke/folder-project
+### 1. Instal Node.js & npm (jika belum terpasang)
+Buka **Terminal** (`Ctrl + Alt + T`) lalu jalankan perintah berikut untuk memasang Node.js 22 LTS melalui NodeSource:
+
+```bash
+sudo apt update
+sudo apt install -y curl unzip
+curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
+sudo apt install -y nodejs
+```
+
+Verifikasi instalasi dengan mengecek versinya:
+```bash
+node -v
+npm -v
+```
+
+### 2. Masuk ke Folder Proyek (`Maze_Robot_with_PID_Controller_Simulator`)
+Jika Anda mengunduh dari GitHub via `git clone` atau file `.zip`, masuk ke folder proyeknya:
+```bash
+# Jika clone dari GitHub:
+git clone https://github.com/<username>/Maze_Robot_with_PID_Controller_Simulator.git
+cd Maze_Robot_with_PID_Controller_Simulator
+
+# Atau jika ekstrak dari file .zip:
+unzip Maze_Robot_with_PID_Controller_Simulator.zip -d ~/Maze_Robot_with_PID_Controller_Simulator
+cd ~/Maze_Robot_with_PID_Controller_Simulator
+```
+
+### 3. Pasang Dependensi & Jalankan Aplikasi
+```bash
+npm install
+npm run dev
+```
+
+Buka browser Anda dan kunjungi:
+```text
+http://localhost:3000
+```
+Untuk menghentikan server kapan saja, tekan `Ctrl + C` di Terminal.
+
+---
+
+## Tutorial Menjalankan di Windows OS
+
+### 1. Instal Node.js & npm (jika belum terpasang)
+1. Unduh installer **Node.js LTS (v20 atau v22)** dari situs resmi [nodejs.org](https://nodejs.org/) (pilih installer `.msi` untuk Windows).
+2. Jalankan installer dan klik **Next** hingga selesai (biarkan opsi bawaan agar `node` dan `npm` otomatis masuk ke *System PATH*).
+3. Buka **Command Prompt (CMD)** atau **PowerShell** (tekan `Win + R`, ketik `cmd` atau `powershell`, lalu `Enter`) dan cek versi:
+   ```cmd
+   node -v
+   npm -v
    ```
 
-2. **Pasang seluruh dependensi** (cukup dijalankan sekali di awal):
-   ```bash
-   npm install
-   ```
+> **Catatan PowerShell:** Jika muncul pesan error *running scripts is disabled on this system* saat menjalankan `npm` di PowerShell, gunakan **Command Prompt (CMD)** atau jalankan perintah ini sekali di PowerShell:
+> ```powershell
+> Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+> ```
 
-3. **Jalankan server pengembangan lokal**:
-   ```bash
-   npm run dev
+### 2. Masuk ke Folder Proyek (`Maze_Robot_with_PID_Controller_Simulator`)
+1. Unduh/ekstrak file `.zip` dari GitHub (atau `git clone`) sehingga folder proyek bernama `Maze_Robot_with_PID_Controller_Simulator` (misalnya di `D:\Projects\Maze_Robot_with_PID_Controller_Simulator`).
+2. Di **Command Prompt** atau **PowerShell**, masuk ke folder proyek tersebut:
+   ```cmd
+   cd /d D:\Projects\Maze_Robot_with_PID_Controller_Simulator
    ```
+   *(Di PowerShell cukup gunakan `cd D:\Projects\Maze_Robot_with_PID_Controller_Simulator`)*
 
-4. **Buka aplikasi di browser** dengan mengunjungi:
-   ```text
-   http://localhost:3000
-   ```
+### 3. Pasang Dependensi & Jalankan Aplikasi
+```cmd
+npm install
+npm run dev
+```
+
+Buka browser (Chrome / Edge / Firefox) dan akses:
+```text
+http://localhost:3000
+```
+Untuk menghentikan server lokal, tekan `Ctrl + C` lalu ketik `Y` jika diminta konfirmasi.
 
 ---
 
