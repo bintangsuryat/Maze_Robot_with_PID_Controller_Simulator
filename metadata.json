@@ -1,0 +1,6 @@
+{
+  "name": "PID Maze - Bean Robotics Lab",
+  "description": "Simulasi interaktif berbasis web untuk pengendalian PID wall-following robot dengan pemindai LiDAR 180 derajat, grafik error real-time, kontrol motor diferensial, dan editor labirin kustom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
